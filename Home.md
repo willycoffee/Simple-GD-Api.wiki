@@ -1,0 +1,1 @@
+Hello! Welcome to the wiki for this simple Geometry Dash API! You can look at the other pages for info.
